@@ -115,8 +115,6 @@ Each service runs independently but exchanges data seamlessly through **Feign Cl
 
 ---
 
-## 🧾 License
 
-This project is open source and available under the [MIT License](LICENSE).
 
 
